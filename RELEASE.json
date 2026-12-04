@@ -1,7 +1,7 @@
 {
   "plugin_files": {
     "plugin/.codex-plugin/plugin.json": {
-      "sha256": "a10b67cf8076f1ecf3a42cb23ea183d66ddeffab55f3f77b215084b89a05c863",
+      "sha256": "b80fa5f194fa2b58c496628a2fc0a5758b5271e1dbfce06a3c9b6d4e9a87e710",
       "size_bytes": 1264
     },
     "plugin/.mcp.json": {
@@ -21,28 +21,28 @@
       "size_bytes": 313
     },
     "plugin/plugin.json": {
-      "sha256": "727b227c5b19e57b06cd3e1c9a4d358c726106249193fe33855cf40bdeab42f9",
+      "sha256": "3a854d2ac9f93781f77f211728fc87094e60e442ffd5012efafd0b2479465df6",
       "size_bytes": 1516
     },
     "plugin/runtime/darwin-arm64/fuyao-comments-review-local": {
-      "sha256": "369978915b8e3a865b8e20e3203e4062286d2a6efbf9e0bd88f806fcbfa18d6d",
-      "size_bytes": 32715760
+      "sha256": "e211317560efad9ddb7150b9a9f7de3ef65355ca713e6b2c321b75af5ac6600d",
+      "size_bytes": 32719024
     },
     "plugin/runtime/darwin-x86_64/fuyao-comments-review-local": {
-      "sha256": "8460ff5dc6c0d9f9e87c7a240625f7d0e3f6e3e71fe384df0c06f47edc23afca",
-      "size_bytes": 33571088
+      "sha256": "7cd53b357edbe701da98129bac02151ffb768a6bb1e38611122cd6875bce62db",
+      "size_bytes": 33575440
     },
     "plugin/runtime/runtime-manifest.json": {
-      "sha256": "e02ced93936c3fbce84e61edbd845730483c21cddce6b9205235c3146e0a0724",
+      "sha256": "8c05fd56e1c8de160d50d040df95b6adec21a8c6a265a610d79d0ea815ad2c80",
       "size_bytes": 651
     },
     "plugin/skills/fuyao-comments-review-setup/SKILL.md": {
-      "sha256": "6cbc951e0b7e934970a8481166ab74316fd859629599fce4efb13c4ff2769a6c",
-      "size_bytes": 2127
+      "sha256": "e71eeb4e511df0cddf906f38883893b91b764dc92cae3b751aa38ea9a3479109",
+      "size_bytes": 2441
     },
     "plugin/skills/fuyao-comments-review/SKILL.md": {
-      "sha256": "921b7f6a4ed9d0dcf1486f86c68afd4311c10abe4f325d0c5761bae53e6ee3eb",
-      "size_bytes": 6614
+      "sha256": "fa699c28966738ee1888d2d7fa0ea7cac05a1cef90c5c5cc00dd5267cad02109",
+      "size_bytes": 6606
     },
     "plugin/skills/fuyao-comments-review/agents/openai.yaml": {
       "sha256": "6ef506959b9e3c9f3769c6f4f406145f9202770b2b0eea1500ddee45423ee9b0",
@@ -61,9 +61,9 @@
       "size_bytes": 866
     }
   },
-  "plugin_version": "0.1.5",
+  "plugin_version": "0.1.6",
   "product": "Fuyao Comments Review",
-  "release_ref": "v0.1.5",
+  "release_ref": "v0.1.6",
   "repository": "https://github.com/jackinexus/fuyao-comments-review-marketplace",
   "schema_version": 1
 }

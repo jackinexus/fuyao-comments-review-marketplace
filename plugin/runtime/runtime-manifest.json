@@ -7,13 +7,13 @@
   "runtimes": {
     "darwin-arm64": {
       "path": "runtime/darwin-arm64/fuyao-comments-review-local",
-      "sha256": "369978915b8e3a865b8e20e3203e4062286d2a6efbf9e0bd88f806fcbfa18d6d",
-      "size": 32715760
+      "sha256": "e211317560efad9ddb7150b9a9f7de3ef65355ca713e6b2c321b75af5ac6600d",
+      "size": 32719024
     },
     "darwin-x86_64": {
       "path": "runtime/darwin-x86_64/fuyao-comments-review-local",
-      "sha256": "8460ff5dc6c0d9f9e87c7a240625f7d0e3f6e3e71fe384df0c06f47edc23afca",
-      "size": 33571088
+      "sha256": "7cd53b357edbe701da98129bac02151ffb768a6bb1e38611122cd6875bce62db",
+      "size": 33575440
     }
   },
   "schema_version": 2

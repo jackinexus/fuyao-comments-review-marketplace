@@ -4,7 +4,9 @@
 
 访问和安装这个公开仓库不需要 GitHub 账号。按提示选择获邀 Google 账号完成 Fuyao 登录。若账号尚未开通，请联系管理员开通使用权限和额度。
 
-正式安装版本为 `v0.1.5`。也可以从 [Fuyao Comments Review 官网](https://www.fuyaomktmate.top/comments-review) 复制同一段安装提示词。
+正式安装版本为 `v0.1.6`。也可以从 [Fuyao Comments Review 官网](https://www.fuyaomktmate.top/comments-review) 复制同一段安装提示词。
+
+从旧版升级会保留有效登录和本机评论历史。首次开启自动续期时，用原来的获邀账号在浏览器授权一次。此后，访问凭证到期时，插件会在下次使用时自动续期。续期授权本身到期或被撤销后，需要再登录。
 
 ## 让 Codex 帮你安装
 
@@ -13,13 +15,13 @@
 ```text
 请添加 Fuyao Comments Review 官方 Marketplace：
 https://github.com/jackinexus/fuyao-comments-review-marketplace.git
-固定使用 ref v0.1.5，安装其中的 Fuyao Comments Review，并帮我完成登录和初始化。
+固定使用 ref v0.1.6，安装其中的 Fuyao Comments Review，并帮我完成登录和初始化。
 ```
 
 Codex CLI 对应命令：
 
 ```zsh
-codex plugin marketplace add https://github.com/jackinexus/fuyao-comments-review-marketplace.git --ref v0.1.5
+codex plugin marketplace add https://github.com/jackinexus/fuyao-comments-review-marketplace.git --ref v0.1.6
 ```
 
 添加后，重启 Codex/ChatGPT 桌面应用，在 Plugins 中选择 `Fuyao Comments Review` 并安装。第一次使用时按提示在浏览器完成 Fuyao 登录；登录成功不等于已经获得额度，未开通时请联系产品所有者。
