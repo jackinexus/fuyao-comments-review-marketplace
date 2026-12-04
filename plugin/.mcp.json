@@ -2,7 +2,7 @@
   "mcpServers": {
     "fuyao_comments_review": {
       "type": "stdio",
-      "command": "/bin/zsh",
+      "command": "zsh",
       "args": [
         "${PLUGIN_ROOT}/bin/launch-local-mcp.zsh",
         "${PLUGIN_ROOT}"

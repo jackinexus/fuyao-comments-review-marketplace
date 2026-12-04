@@ -1,6 +1,6 @@
 {
   "name": "fuyao-comments-review",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Generate auditable Instagram and TikTok comment-section review reports.",
   "author": {
     "name": "Jack Wu"
